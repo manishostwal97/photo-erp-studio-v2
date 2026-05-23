@@ -1,0 +1,24 @@
+{
+  "overview": "A full-featured Photography Studio ERP for managing invoices, clients, team assignments, payments, equipment rental, and delivery workflows.",
+  "features": [
+    "Invoice management with auto-numbering and PDF export",
+    "Client profiles with payment history and delivery gallery",
+    "Team management with assignment tracking",
+    "Equipment rental module",
+    "Dashboard with revenue analytics",
+    "Calendar with booking conflict detection",
+    "Expense tracking with auto-sync",
+    "WhatsApp payment reminders",
+    "Mobile-responsive layout with table scrolling"
+  ],
+  "category": "erp",
+  "tags": [
+    "photography",
+    "studio",
+    "invoice",
+    "erp",
+    "business-management",
+    "mobile-responsive"
+  ],
+  "last_updated": "2026-05-23T07:23:50.856Z"
+}
